@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glow & Co. | Luxury Cosmetics Store</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Arial', sans-serif;
+        }
+
+        body {
+            background-color: #faf7f5;
+            color: #333333;
+        }
+
+
+        .navbar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 50px;
+            background-color: #ffffff;
+            border-bottom: 1px solid #eae1da;
+        }
+
+        .logo {
+            font-size: 22px;
+            font-weight: bold;
+            color: #4a3b32;
+            letter-spacing: 1px;
+        }
+
+        .nav-links {
+            display: flex;
+            list-style: none;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            text-decoration: none;
+            color: #666666;
+            font-weight: 500;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 40px 20px;
+        }
+
+
+        .featured-product {
+            display: flex;
+            background-color: #ffffff;
+            padding: 40px;
+            border-radius: 12px;
+            border: 1px solid #eae1da;
+            gap: 50px;
+            align-items: center;
+            margin-bottom: 60px;
+        }
+
+        .featured-image {
+            flex: 1;
+            text-align: center;
+        }
+
+        .featured-image img {
+            max-width: 80%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .featured-details {
+            flex: 1;
+        }
+
+        .brand-badge {
+            font-size: 12px;
+            text-transform: uppercase;
+            color: #9c8070;
+            letter-spacing: 2px;
+            margin-bottom: 10px;
+            font-weight: bold;
+        }
+
+        .product-title {
+            font-size: 30px;
+            color: #2c221e;
+            margin-bottom: 15px;
+        }
+
+        .product-price {
+            font-size: 22px;
+            color: #e67e22;
+            font-weight: bold;
+            margin-bottom: 20px;
+        }
+
+        .product-description {
+            font-size: 15px;
+            color: #666666;
+            line-height: 1.6;
+            margin-bottom: 25px;
+        }
+
+
+        .shade-selection {
+            margin-bottom: 25px;
+        }
+
+        .shade-title {
+            font-size: 14px;
+            font-weight: bold;
+            margin-bottom: 10px;
+            color: #4a3b32;
+        }
+
+        .shades {
+            display: flex;
+            gap: 10px;
+        }
+
+        .shade-circle {
+            width: 25px;
+            height: 25px;
+            border-radius: 50%;
+            cursor: pointer;
+            border: 2px solid transparent;
+        }
+
+        .shade-circle:hover {
+            border-color: #4a3b32;
+        }
+
+        .shade-1 {
+            background-color: #f3d1be;
+        }
+
+        .shade-2 {
+            background-color: #eec1a4;
+        }
+
+        .shade-3 {
+            background-color: #e5af8e;
+        }
+
+
+        .section-heading {
+            font-size: 24px;
+            color: #4a3b32;
+            margin-bottom: 25px;
+            text-align: center;
+            position: relative;
+        }
+
+
+        .product-grid {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+
+        }
+
+
+        .product-card {
+            background-color: #ffffff;
+            border: 1px solid #eae1da;
+            border-radius: 8px;
+            padding: 20px;
+            flex: 1;
+            min-width: 250px;
+            text-align: center;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+
+        .product-card img {
+            max-width: 100%;
+            height: 180px;
+            object-fit: contain;
+            margin-bottom: 15px;
+            border-radius: 6px;
+        }
+
+        .card-title {
+            font-size: 18px;
+            color: #2c221e;
+            margin-bottom: 10px;
+        }
+
+        .card-price {
+            font-size: 16px;
+            color: #e67e22;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .btn {
+            background-color: #4a3b32;
+            color: white;
+            border: none;
+            padding: 12px 20px;
+            font-size: 15px;
+            font-weight: bold;
+            border-radius: 6px;
+            cursor: pointer;
+            width: 100%;
+            transition: background 0.3s;
+        }
+
+        .btn:hover {
+            background-color: #695447;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="navbar">
+        <div class="logo">GLOW & CO.</div>
+        <ul class="nav-links">
+            <li><a href="#">Shop</a></li>
+            <li><a href="#">About Us</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </div>
+
+    <div class="container">
+
+        <div class="featured-product">
+            <div class="featured-image">
+                <img src="foundation.webp" alt="Liquid Foundation">
+            </div>
+            <div class="featured-details">
+                <div class="brand-badge">Glow & Co. Premium</div>
+                <h1 class="product-title">Flawless Liquid Foundation</h1>
+                <div class="product-price">$38.00</div>
+                <p class="product-description">
+                    Experience a weightless, skin-loving liquid foundation that delivers buildable medium-to-full
+                    coverage. Formulated with neutral to cool undertones to give your skin a natural, bright, and
+                    radiant finish that lasts all day.
+                </p>
+                <div class="shade-selection">
+                    <div class="shade-title">Select Finish Tone:</div>
+                    <div class="shades">
+                        <div class="shade-circle shade-1" title="Neutral Light"></div>
+                        <div class="shade-circle shade-2" title="Warm Beige"></div>
+                        <div class="shade-circle shade-3" title="Medium Tan"></div>
+                    </div>
+                </div>
+                <button class="btn">Add to Bag</button>
+            </div>
+        </div>
+
+        <h2 class="section-heading">Explore More Essentials</h2>
+
+        <div class="product-grid">
+
+            <div class="product-card">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1596462502278-27bfdc403348?q=80&w=500"
+                        alt="Blush Palette">
+                    <h3 class="card-title">Radiant Cheek Blush</h3>
+                </div>
+                <div>
+                    <div class="card-price">$24.00</div>
+                    <button class="btn">Add to Bag</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1586495777744-4413f21062fa?q=80&w=500" alt="Lipstick">
+                    <h3 class="card-title">Matte Hydrating Lipstick</h3>
+                </div>
+                <div>
+                    <div class="card-price">$18.00</div>
+                    <button class="btn">Add to Bag</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div>
+                    <img src="https://images.unsplash.com/photo-1620916566398-39f1143ab7be?q=80&w=500"
+                        alt="Setting Powder">
+                    <h3 class="card-title">Translucent Setting Powder</h3>
+                </div>
+                <div>
+                    <div class="card-price">$28.00</div>
+                    <button class="btn">Add to Bag</button>
+                </div>
+            </div>
+
+        </div>
+    </div>
+</body>
+
+</html>
